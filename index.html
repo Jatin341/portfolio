@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jatin - Portfolio of a Software Developer specializing in Spring Boot, REST APIs, SQL Query Optimization, and Secure Backend Architectures.">
+    <meta name="author" content="Jatin">
+    <title>Jatin | Software Developer & Backend Architect</title>
+    
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Cinematic Glows -->
+    <div class="glow-bg glow-blue"></div>
+    <div class="glow-bg glow-red"></div>
+
+    <!-- Navigation Header -->
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="#hero" class="logo" id="nav-logo">
+                <span class="logo-text">JATIN</span>
+                <span class="logo-dot"></span>
+            </a>
+            
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="nav-link active" id="link-hero">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+                    <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+                    <li><a href="#experience" class="nav-link" id="link-experience">Experience</a></li>
+                    <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+                    <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-nav btn-neon-blue" id="cta-contact">Connect <i class="fa-solid fa-arrow-right"></i></a>
+                <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-overlay">
+        <ul class="mobile-nav-links">
+            <li><a href="#hero" class="mobile-link" id="mob-link-hero">Home</a></li>
+            <li><a href="#about" class="mobile-link" id="mob-link-about">About</a></li>
+            <li><a href="#projects" class="mobile-link" id="mob-link-projects">Projects</a></li>
+            <li><a href="#experience" class="mobile-link" id="mob-link-experience">Experience</a></li>
+            <li><a href="#skills" class="mobile-link" id="mob-link-skills">Skills</a></li>
+            <li><a href="#contact" class="mobile-link" id="mob-link-contact">Contact</a></li>
+            <li><a href="#contact" class="btn btn-neon-red" id="mob-cta-contact">Connect</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section-hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-hello neon-text-blue">
+                        <span class="pulse-dot"></span> Open for roles
+                    </div>
+                    <h1 class="hero-title">
+                        Building Secure & <span class="gradient-text">Scalable</span> Backend Systems
+                    </h1>
+                    <p class="hero-subtitle">
+                        I am Jatin, a Software Developer specializing in robust Spring Boot microservices, high-performance database architectures, and secure payment APIs.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-lg btn-neon-red" id="hero-btn-work">Explore Work</a>
+                        <a href="#contact" class="btn btn-lg btn-glass" id="hero-btn-connect">Get In Touch</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="profile-card-container">
+                        <!-- Profile Image Frame with Rotating Neon Glow border -->
+                        <div class="profile-frame">
+                            <div class="profile-images">
+                                <img src="assets/profile_side.jpg" alt="Jatin Profile" class="profile-img active" id="img-profile-side">
+                                <img src="assets/profile_front.jpg" alt="Jatin Profile" class="profile-img" id="img-profile-front">
+                            </div>
+                            <div class="frame-border-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" class="scroll-link" aria-label="Scroll Down">
+                    <span class="scroll-mouse">
+                        <span class="scroll-wheel"></span>
+                    </span>
+                    <span class="scroll-text">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="neon-text-blue">//</span> About Me</h2>
+                    <p class="section-tagline">Engineered for performance and security</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info card-glass">
+                        <p class="lead-text">
+                            I am a backend developer who focuses on query optimization, bulletproof security, and clean code architectures.
+                        </p>
+                        <p>
+                            Holding a B.Tech in Computer Science and Engineering, I specialize in building secure Spring Boot services. I have hands-on experience handling complex banking and payment APIs, remediating critical portal vulnerabilities (VAPT), and developing microservice interactions.
+                        </p>
+                        <p>
+                            From integrating Redis caching layers and optimizing relational schemas, to deploying message queues like Apache Kafka, I align engineering choices with system efficiency and robust performance.
+                        </p>
+                    </div>
+                    
+                    <div class="about-stats-grid">
+                        <div class="stat-card card-glass text-center">
+                            <div class="stat-num neon-text-red" id="stat-years">2+</div>
+                            <div class="stat-label">Years Exp</div>
+                        </div>
+                        <div class="stat-card card-glass text-center">
+                            <div class="stat-num neon-text-blue" id="stat-projects">350+</div>
+                            <div class="stat-label">LeetCode Solved</div>
+                        </div>
+                        <div class="stat-card card-glass text-center">
+                            <div class="stat-num neon-text-blue" id="stat-coffee">40ms</div>
+                            <div class="stat-label">Query Time (Optimized)</div>
+                        </div>
+                        <div class="stat-card card-glass text-center">
+                            <div class="stat-num neon-text-red" id="stat-github">500+</div>
+                            <div class="stat-label">Git Commits</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="neon-text-red">//</span> Showcase Projects</h2>
+                    <p class="section-tagline">My verified creations and certifications</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 (SQL Certificates) -->
+                    <div class="project-card card-glass">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project1.jpg" alt="SQL Certificates" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://www.hackerrank.com/certificates/dafe226dfbbf" target="_blank" class="btn-project-link" aria-label="View Intermediate Certificate"><i class="fa-solid fa-certificate"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-tag neon-text-red">Verification</span>
+                            <h3 class="project-name">HackerRank SQL Certifications</h3>
+                            <p class="project-desc">
+                                Verified mastery in writing complex subqueries, advanced joins, database schema tuning, query profiling, and SQL problem-solving.
+                            </p>
+                            <div class="project-tech" style="margin-bottom: 20px;">
+                                <span>SQL</span>
+                                <span>MySQL</span>
+                                <span>Query Optimization</span>
+                            </div>
+                            <div class="project-extra-actions" style="display: flex; gap: 10px; margin-top: auto;">
+                                <a href="https://www.hackerrank.com/certificates/dafe226dfbbf" target="_blank" class="btn btn-nav btn-neon-blue w-100" style="padding: 6px 12px; font-size: 0.8rem;">Intermediate Cert <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://www.hackerrank.com/certificates/3c5286f6cd40" target="_blank" class="btn btn-nav btn-neon-red w-100" style="padding: 6px 12px; font-size: 0.8rem;">Basic Cert <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 (MediConnect) -->
+                    <div class="project-card card-glass">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project2.jpg" alt="MediConnect Telemedicine Project" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://mediconnect-dckz.onrender.com/" target="_blank" class="btn-project-link" aria-label="View MediConnect Demo"><i class="fa-solid fa-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-tag neon-text-blue">Telemedicine</span>
+                            <h3 class="project-name">MediConnect</h3>
+                            <p class="project-desc">
+                                Multi-role telemedicine portal with secure JWT auth, WebSockets chat, WebRTC consultation screens, Razorpay payment confirmation webhook, and automated PDF prescription exports.
+                            </p>
+                            <div class="project-tech" style="margin-bottom: 20px;">
+                                <span>Spring Boot</span>
+                                <span>WebSocket (STOMP)</span>
+                                <span>Docker</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="project-extra-actions" style="margin-top: auto;">
+                                <a href="https://mediconnect-dckz.onrender.com/" target="_blank" class="btn btn-nav btn-neon-blue w-100">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 (TechStore) -->
+                    <div class="project-card card-glass">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project3.jpg" alt="TechStore E-Commerce Project" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://techstore-xi.vercel.app/" target="_blank" class="btn-project-link" aria-label="View TechStore Demo"><i class="fa-solid fa-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-tag neon-text-blue">E-Commerce</span>
+                            <h3 class="project-name">TechStore</h3>
+                            <p class="project-desc">
+                                E-Commerce REST APIs implementing paginated product lookups. Boosted speed using a Redis caching catalog layer. Benchmarked to handle 700 concurrent requests smoothly.
+                            </p>
+                            <div class="project-tech" style="margin-bottom: 20px;">
+                                <span>Spring Boot</span>
+                                <span>Redis</span>
+                                <span>REST APIs</span>
+                                <span>Postman</span>
+                            </div>
+                            <div class="project-extra-actions" style="margin-top: auto;">
+                                <a href="https://techstore-xi.vercel.app/" target="_blank" class="btn btn-nav btn-neon-blue w-100">Live API <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section-experience">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="neon-text-blue">//</span> Career Journey</h2>
+                    <p class="section-tagline">My technical path, achievements and milestones</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Bar -->
+                    <div class="timeline-bar"></div>
+
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot neon-bg-blue"></div>
+                        <div class="timeline-content card-glass">
+                            <div class="timeline-header">
+                                <span class="timeline-date neon-text-blue">April 2026 - Present</span>
+                                <h3 class="timeline-role">Software Developer</h3>
+                            </div>
+                            <h4 class="timeline-company">MBit Computraining Pvt. Ltd (Jaipur)</h4>
+                            <p class="timeline-desc" style="font-size:0.9rem; line-height: 1.5; color: var(--text-main);">
+                                • Developed and maintained REST APIs in Spring Boot for banking and payment-related modules within the RSCB core banking application, supporting branch operations.<br>
+                                • Built a biometric-based teller authentication module integrating Aadhaar UIDAI APIs with OTP fallback, resolving IE-compatibility login challenges.<br>
+                                • Remediated security VAPT findings on an IIS 8.5-hosted portal—implementing custom HTTP security headers, enforcing SSL redirection, and adding custom error pages.<br>
+                                • Debugged XML-based workflow engines and XSL/XHTML frontend screens in TCS BaNCS platforms.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot neon-bg-red"></div>
+                        <div class="timeline-content card-glass">
+                            <div class="timeline-header">
+                                <span class="timeline-date neon-text-red">Jan 2025 - Mar 2026</span>
+                                <h3 class="timeline-role">Software Developer</h3>
+                            </div>
+                            <h4 class="timeline-company">Neepanlok Infotech (Faridabad)</h4>
+                            <p class="timeline-desc" style="font-size:0.9rem; line-height: 1.5; color: var(--text-main);">
+                                • Built backend security APIs for PAATHS telemedicine booking, implementing Spring Security JWT with role-based records controls (RBAC) across Patient, Doctor, and Admin roles.<br>
+                                • Wrote RESTful microservices in Spring Boot using TDD methodologies, achieving 50% unit test coverage using JUnit 5 and Mockito mock tests.<br>
+                                • Optimized database queries by designing composite index clusters and lookup tables, slicing query execution times from 80ms to 40ms.<br>
+                                • Integrated Apache Kafka queue pipelines to support asynchronous chat delivery logs and patient real-time status alerts.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 (Education) -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot neon-bg-blue"></div>
+                        <div class="timeline-content card-glass">
+                            <div class="timeline-header">
+                                <span class="timeline-date neon-text-blue">2020 - 2024</span>
+                                <h3 class="timeline-role">Bachelor of Technology (CSE)</h3>
+                            </div>
+                            <h4 class="timeline-company">J C Bose University of Science and Technology (Faridabad)</h4>
+                            <p class="timeline-desc" style="font-size:0.9rem; line-height: 1.5; color: var(--text-muted);">
+                                Graduated with a focus in Computer Science and Engineering. Built solid principles in Data Structures, Algorithms, Relational Database Management Systems, Object-Oriented Programming, and Web Security.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="neon-text-red">//</span> Skills Inventory</h2>
+                    <p class="section-tagline">My backend engineering toolkit</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Skill 1 -->
+                    <div class="skill-card card-glass">
+                        <div class="skill-header">
+                            <i class="fa-brands fa-java skill-icon neon-text-red"></i>
+                            <span class="skill-name">Java, SQL & C Languages</span>
+                            <span class="skill-percentage neon-text-red">92%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill neon-bg-red" style="width: 92%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 2 -->
+                    <div class="skill-card card-glass">
+                        <div class="skill-header">
+                            <i class="fa-solid fa-gears skill-icon neon-text-blue"></i>
+                            <span class="skill-name">Spring Boot, MVC & Data JPA</span>
+                            <span class="skill-percentage neon-text-blue">95%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill neon-bg-blue" style="width: 95%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 3 -->
+                    <div class="skill-card card-glass">
+                        <div class="skill-header">
+                            <i class="fa-solid fa-shield-halved skill-icon neon-text-blue"></i>
+                            <span class="skill-name">Spring Security, JWT & RBAC</span>
+                            <span class="skill-percentage neon-text-blue">88%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill neon-bg-blue" style="width: 88%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 4 -->
+                    <div class="skill-card card-glass">
+                        <div class="skill-header">
+                            <i class="fa-solid fa-database skill-icon neon-text-red"></i>
+                            <span class="skill-name">MySQL, Redis & Query Tuning</span>
+                            <span class="skill-percentage neon-text-red">90%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill neon-bg-red" style="width: 90%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 5 -->
+                    <div class="skill-card card-glass">
+                        <div class="skill-header">
+                            <i class="fa-brands fa-docker skill-icon neon-text-blue"></i>
+                            <span class="skill-name">Docker, Maven & Developer Tools</span>
+                            <span class="skill-percentage neon-text-blue">80%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill neon-bg-blue" style="width: 80%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 6 -->
+                    <div class="skill-card card-glass">
+                        <div class="skill-header">
+                            <i class="fa-solid fa-comments skill-icon neon-text-red"></i>
+                            <span class="skill-name">JUnit 5, Mockito & Apache Kafka</span>
+                            <span class="skill-percentage neon-text-red">85%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill neon-bg-red" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="neon-text-blue">//</span> Contact</h2>
+                    <p class="section-tagline">Let's create something robust and secure</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-info-panel">
+                        <div class="info-card card-glass">
+                            <i class="fa-solid fa-envelope info-icon neon-text-blue"></i>
+                            <div class="info-content">
+                                <h3>Email</h3>
+                                <a href="mailto:jbansal360@gmail.com">jbansal360@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="info-card card-glass">
+                            <i class="fa-solid fa-location-dot info-icon neon-text-red"></i>
+                            <div class="info-content">
+                                <h3>Location</h3>
+                                <p>Faridabad, Haryana, India (Open to Remote / Relocation)</p>
+                            </div>
+                        </div>
+                        <div class="info-card card-glass">
+                            <i class="fa-solid fa-link info-icon neon-text-blue"></i>
+                            <div class="info-content">
+                                <h3>Social Media</h3>
+                                <div class="social-links">
+                                    <a href="https://github.com/Jatin341" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                    <a href="https://www.linkedin.com/in/jatin-1a6485241?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container card-glass">
+                        <form id="portfolio-contact-form">
+                            <div class="form-row">
+                                <div class="form-group floating-group">
+                                    <input type="text" id="form-name" required placeholder=" ">
+                                    <label for="form-name">Your Name</label>
+                                </div>
+                                <div class="form-group floating-group">
+                                    <input type="email" id="form-email" required placeholder=" ">
+                                    <label for="form-email">Your Email</label>
+                                </div>
+                            </div>
+                            <div class="form-group floating-group">
+                                    <input type="text" id="form-subject" required placeholder=" ">
+                                    <label for="form-subject">Subject</label>
+                            </div>
+                            <div class="form-group floating-group">
+                                <textarea id="form-message" required placeholder=" " rows="5"></textarea>
+                                <label for="form-message">Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-lg btn-neon-blue w-100" id="form-submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="spinner" id="form-spinner"></span>
+                            </button>
+                        </form>
+                        
+                        <!-- Success Popup Alert -->
+                        <div class="success-overlay" id="form-success">
+                            <div class="success-content card-glass">
+                                <div class="success-icon-wrapper">
+                                    <i class="fa-solid fa-check success-icon"></i>
+                                </div>
+                                <h3>Message Transmitted</h3>
+                                <p>Thank you! Your message has been routed successfully. Jatin will contact you shortly.</p>
+                                <button class="btn btn-neon-red" id="success-close-btn">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Jatin. All rights reserved.</p>
+            <p class="footer-design">Designed & Built with <i class="fa-solid fa-heart neon-text-red"></i></p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
